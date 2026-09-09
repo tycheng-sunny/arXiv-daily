@@ -38,7 +38,7 @@ from reportlab.platypus.flowables import HRFlowable
 
 # ------------------------------- CONFIG --------------------------------
 CATEGORY       = "astro-ph.GA"   # arXiv category
-MAX_RESULTS    = 50              # how many recent papers to fetch
+MAX_RESULTS    = eval(input("Number of Results: "))              # how many recent papers to fetch
 MAX_AUTHORS    = 5               # show at most this many authors, then "et al."
 DAYS_BACK      = None            # e.g. 2 -> only papers from last 2 days; None -> no filter
 PAGE_SIZE      = A4              # A4 or letter
