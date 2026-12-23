@@ -14,7 +14,7 @@ Building on the original `pdf-output` branch, which generates a daily arXiv read
 ## Usage
 
 ### Quick use
-User can access the page directly at [astro-ph daily](https://tycheng-sunny.github.io/arxiv-daily/). For convenient access, one can simply add it to your mobile device's home screen:
+User can access the page directly at [astro-ph daily](https://tycheng-sunny.github.io/arXiv-daily/). For convenient access, one can simply add it to your mobile device's home screen:
    - **iPhone (Safari):** Share → *Add to Home Screen*
    - **Android (Chrome):** ⋮ menu → *Add to Home screen* / *Install app*
 
